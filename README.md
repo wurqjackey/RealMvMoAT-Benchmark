@@ -41,10 +41,10 @@ We plan to release the **test set** soon. These will include additional videos f
 If you use RealMvMoAT in your research, please cite the following paper:
 
 ```bibtex
-@article{wu2026fusion,
-  title={Novel Framework and Benchmarks for Multi-View Pedestrian Association and Tracking on Mobile Aerial-Ground Platforms},
+@article{wu2026beyond,
+  title={Beyond Appearance: A Multi-cue Framework and Large-scale Benchmark for Pedestrian Association and Tracking on Mobile Aerial-Ground Platforms},
   author={Wu, Ruiqi and Jiao, Bingliang and Han, Ruize and Yu, Hangzheng and Jiang, Xunkai and Wang, Shining and Hu, Yuanqi and Wang, Wenxuan and Wang, Peng},
-  journal={arXiv preprint arXiv:26XX.XXXX},
+  journal={arXiv preprint arXiv:2607.23803},
   year={2026}
 }
 ```
